@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NextGen Demo</string>
+    <string name="app_title">Next-Gen SDK Demo</string>
+    <string name="app_subtitle">With Ktor HTTP Client</string>
+    <string name="refresh_posts">Refresh Posts</string>
+</resources>
